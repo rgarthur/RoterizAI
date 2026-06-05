@@ -1,0 +1,12 @@
+<svg width="720" height="420" viewBox="0 0 720 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="420" rx="30" fill="#ecfeff"/>
+  <rect x="58" y="52" width="604" height="316" rx="28" fill="#ffffff"/>
+  <path d="M266 94h149l23 42v175c0 24-19 43-43 43H286c-24 0-43-19-43-43V136l23-42Z" fill="#cffafe"/>
+  <path d="M280 94h121v42H280V94Z" fill="#f8fafc"/>
+  <rect x="270" y="176" width="142" height="93" rx="12" fill="#67e8f9"/>
+  <path d="M293 212h96" stroke="#0f766e" stroke-width="9" stroke-linecap="round"/>
+  <path d="M310 240h62" stroke="#0f766e" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="494" cy="261" r="56" fill="#a7f3d0"/>
+  <path d="M476 259l22 22 39-48" stroke="#047857" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="161" y="333" fill="#134e4a" font-family="Arial, sans-serif" font-size="40" font-weight="800">LUSHE CREATORS</text>
+</svg>

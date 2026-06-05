@@ -1,0 +1,15 @@
+<svg width="720" height="420" viewBox="0 0 720 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="420" rx="30" fill="#eff6ff"/>
+  <rect x="48" y="48" width="624" height="324" rx="32" fill="#ffffff"/>
+  <circle cx="236" cy="176" r="70" fill="#dbeafe"/>
+  <circle cx="202" cy="121" r="28" fill="#93c5fd"/>
+  <circle cx="274" cy="121" r="28" fill="#93c5fd"/>
+  <circle cx="213" cy="177" r="9" fill="#0f172a"/>
+  <circle cx="259" cy="177" r="9" fill="#0f172a"/>
+  <path d="M225 212c10 9 22 9 33 0" stroke="#0f172a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M407 145h115c19 0 34 15 34 34v88c0 19-15 34-34 34H407c-19 0-34-15-34-34v-88c0-19 15-34 34-34Z" fill="#bfdbfe"/>
+  <path d="M422 194h82" stroke="#1d4ed8" stroke-width="11" stroke-linecap="round"/>
+  <path d="M422 230h60" stroke="#1d4ed8" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="531" cy="265" r="38" fill="#60a5fa"/>
+  <text x="180" y="338" fill="#1e3a8a" font-family="Arial, sans-serif" font-size="42" font-weight="800">AMIGUITOS</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg width="720" height="420" viewBox="0 0 720 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="420" rx="30" fill="#fff7ed"/>
+  <rect x="38" y="44" width="644" height="332" rx="26" fill="#ffffff"/>
+  <circle cx="510" cy="192" r="96" fill="#f97316"/>
+  <circle cx="548" cy="149" r="52" fill="#ef4444"/>
+  <path d="M479 104c-11-34 29-52 55-64 3 36-11 63-55 64Z" fill="#22c55e"/>
+  <path d="M514 121c58 42 94 103 77 142-17 41-83 44-143 4-59-39-88-101-64-140 21-34 77-44 130-6Z" fill="#dc2626"/>
+  <path d="M172 124h142c17 0 31 14 31 31v139H141V155c0-17 14-31 31-31Z" fill="#0f172a"/>
+  <path d="M164 159h158v110H164V159Z" fill="#fde68a"/>
+  <path d="M198 209c21-30 55-30 88 0" stroke="#ea580c" stroke-width="15" stroke-linecap="round"/>
+  <text x="154" y="329" fill="#0f172a" font-family="Arial, sans-serif" font-size="38" font-weight="800">ASTRO FOODZ</text>
+</svg>
